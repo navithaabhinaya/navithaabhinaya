@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="56" viewBox="0 0 1000 56" role="img" aria-label="ABOUT ME">
+<title>ABOUT ME</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0D0E20"/><stop offset="0.55" stop-color="#1B1550"/><stop offset="1" stop-color="#2D1C7F"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#C8B3F6" stop-opacity="0.55"/><stop offset="1" stop-color="#C8B3F6" stop-opacity="0"/></radialGradient>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.18"/></pattern>
+</defs>
+<g opacity="0.8"><rect x="232" y="23" width="2" height="2" fill="#B0A9E5"><animate attributeName="opacity" values="1;0.15;1" dur="2.16s" begin="0.18s" repeatCount="indefinite"/></rect>
+<rect x="140" y="15" width="2" height="2" fill="#B0A9E5"><animate attributeName="opacity" values="1;0.15;1" dur="2.76s" begin="0.12s" repeatCount="indefinite"/></rect>
+<rect x="499" y="29" width="2" height="2" fill="#B0A9E5"><animate attributeName="opacity" values="1;0.15;1" dur="4.2s" begin="1.61s" repeatCount="indefinite"/></rect>
+<rect x="496" y="14" width="2" height="2" fill="#FFFFFF"><animate attributeName="opacity" values="1;0.15;1" dur="3.11s" begin="1.9s" repeatCount="indefinite"/></rect>
+<rect x="933" y="24" width="2" height="2" fill="#FFFFFF"><animate attributeName="opacity" values="1;0.15;1" dur="1.88s" begin="3.26s" repeatCount="indefinite"/></rect>
+<rect x="395" y="39" width="2" height="2" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="3.52s" begin="1.35s" repeatCount="indefinite"/></rect>
+<rect x="707" y="5" width="2" height="2" fill="#B0A9E5"><animate attributeName="opacity" values="1;0.15;1" dur="3.29s" begin="0.57s" repeatCount="indefinite"/></rect>
+<rect x="65" y="34" width="2" height="2" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="3.64s" begin="0.59s" repeatCount="indefinite"/></rect>
+<rect x="880" y="37" width="2" height="2" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="2.43s" begin="1.43s" repeatCount="indefinite"/></rect>
+<rect x="899" y="27" width="3" height="3" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="3.14s" begin="1.26s" repeatCount="indefinite"/></rect>
+<g fill="#C8B3F6" opacity="0.8"><rect x="896" y="28" width="2" height="1"/><rect x="903" y="28" width="2" height="1"/><rect x="900" y="24" width="1" height="2"/><rect x="900" y="31" width="1" height="2"/><animate attributeName="opacity" values="0.9;0;0.9" dur="3.14s" begin="1.26s" repeatCount="indefinite"/></g>
+<rect x="659" y="53" width="2" height="2" fill="#B0A9E5"><animate attributeName="opacity" values="1;0.15;1" dur="2.5s" begin="1.42s" repeatCount="indefinite"/></rect>
+<rect x="291" y="32" width="2" height="2" fill="#B0A9E5"><animate attributeName="opacity" values="1;0.15;1" dur="2.6s" begin="3.63s" repeatCount="indefinite"/></rect>
+<rect x="302" y="21" width="2" height="2" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="2.83s" begin="1.51s" repeatCount="indefinite"/></rect>
+<rect x="854" y="45" width="2" height="2" fill="#B0A9E5"><animate attributeName="opacity" values="1;0.15;1" dur="3.51s" begin="0.47s" repeatCount="indefinite"/></rect>
+<rect x="954" y="42" width="2" height="2" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="2.19s" begin="3.07s" repeatCount="indefinite"/></rect>
+<rect x="307" y="7" width="3" height="3" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="2.59s" begin="0.68s" repeatCount="indefinite"/></rect>
+<g fill="#C8B3F6" opacity="0.8"><rect x="304" y="8" width="2" height="1"/><rect x="311" y="8" width="2" height="1"/><rect x="308" y="4" width="1" height="2"/><rect x="308" y="11" width="1" height="2"/><animate attributeName="opacity" values="0.9;0;0.9" dur="2.59s" begin="0.68s" repeatCount="indefinite"/></g>
+<rect x="237" y="8" width="2" height="2" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="2.78s" begin="0.32s" repeatCount="indefinite"/></rect>
+<rect x="71" y="18" width="2" height="2" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="1.85s" begin="0.43s" repeatCount="indefinite"/></rect>
+<rect x="533" y="33" width="2" height="2" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="3.65s" begin="3.92s" repeatCount="indefinite"/></rect>
+<rect x="64" y="12" width="3" height="3" fill="#B0A9E5"><animate attributeName="opacity" values="1;0.15;1" dur="2.59s" begin="2.63s" repeatCount="indefinite"/></rect>
+<g fill="#C8B3F6" opacity="0.8"><rect x="61" y="13" width="2" height="1"/><rect x="68" y="13" width="2" height="1"/><rect x="65" y="9" width="1" height="2"/><rect x="65" y="16" width="1" height="2"/><animate attributeName="opacity" values="0.9;0;0.9" dur="2.59s" begin="2.63s" repeatCount="indefinite"/></g>
+<rect x="306" y="22" width="2" height="2" fill="#FFFFFF"><animate attributeName="opacity" values="1;0.15;1" dur="1.61s" begin="3.34s" repeatCount="indefinite"/></rect>
+<rect x="215" y="3" width="2" height="2" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="4.16s" begin="3.48s" repeatCount="indefinite"/></rect>
+<rect x="827" y="52" width="2" height="2" fill="#B0A9E5"><animate attributeName="opacity" values="1;0.15;1" dur="2.58s" begin="1.72s" repeatCount="indefinite"/></rect>
+<rect x="123" y="5" width="2" height="2" fill="#B0A9E5"><animate attributeName="opacity" values="1;0.15;1" dur="3.04s" begin="1.89s" repeatCount="indefinite"/></rect>
+<rect x="158" y="24" width="3" height="3" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="3.48s" begin="2.88s" repeatCount="indefinite"/></rect>
+<rect x="92" y="45" width="2" height="2" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="3.97s" begin="1.82s" repeatCount="indefinite"/></rect></g>
+<line x1="0" y1="28" x2="1000" y2="28" stroke="#2D1C7F" stroke-width="2" stroke-dasharray="3 6"/>
+<rect x="425.36" y="8" width="149.28" height="40" rx="8" fill="#0D0E20" stroke="#7546E8" stroke-width="2"/>
+<text x="500.0" y="34" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="18" font-weight="800" letter-spacing="2" fill="#C8B3F6"><tspan fill="#7546E8">✦ </tspan>ABOUT ME<tspan fill="#7546E8"> ✦</tspan></text>
+</svg>

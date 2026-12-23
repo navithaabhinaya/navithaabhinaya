@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="622" viewBox="0 0 1000 622" role="img" aria-label="Experience and education timeline">
+<title>Experience and education timeline</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0D0E20"/><stop offset="0.55" stop-color="#1B1550"/><stop offset="1" stop-color="#2D1C7F"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#C8B3F6" stop-opacity="0.55"/><stop offset="1" stop-color="#C8B3F6" stop-opacity="0"/></radialGradient>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.18"/></pattern>
+</defs>
+<rect width="1000" height="622" rx="14" fill="#0D0E20"/>
+<g opacity="0.45"><rect x="474" y="382" width="2" height="2" fill="#B0A9E5"><animate attributeName="opacity" values="1;0.15;1" dur="4.11s" begin="0.03s" repeatCount="indefinite"/></rect>
+<rect x="514" y="474" width="2" height="2" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="2.57s" begin="3.75s" repeatCount="indefinite"/></rect>
+<rect x="716" y="41" width="2" height="2" fill="#B0A9E5"><animate attributeName="opacity" values="1;0.15;1" dur="3.64s" begin="1.81s" repeatCount="indefinite"/></rect>
+<rect x="742" y="432" width="2" height="2" fill="#B0A9E5"><animate attributeName="opacity" values="1;0.15;1" dur="1.75s" begin="0.53s" repeatCount="indefinite"/></rect>
+<rect x="892" y="604" width="2" height="2" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="3.89s" begin="3.55s" repeatCount="indefinite"/></rect>
+<rect x="941" y="298" width="2" height="2" fill="#B0A9E5"><animate attributeName="opacity" values="1;0.15;1" dur="3.7s" begin="1.69s" repeatCount="indefinite"/></rect>
+<rect x="89" y="273" width="2" height="2" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="2.42s" begin="3.24s" repeatCount="indefinite"/></rect>
+<rect x="204" y="5" width="2" height="2" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="4.2s" begin="3.38s" repeatCount="indefinite"/></rect>
+<rect x="142" y="24" width="2" height="2" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="4.4s" begin="0.02s" repeatCount="indefinite"/></rect>
+<rect x="782" y="592" width="2" height="2" fill="#B0A9E5"><animate attributeName="opacity" values="1;0.15;1" dur="2.56s" begin="3.57s" repeatCount="indefinite"/></rect>
+<rect x="136" y="552" width="2" height="2" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="3.26s" begin="2.15s" repeatCount="indefinite"/></rect>
+<rect x="202" y="430" width="2" height="2" fill="#B0A9E5"><animate attributeName="opacity" values="1;0.15;1" dur="3.45s" begin="0.37s" repeatCount="indefinite"/></rect>
+<rect x="593" y="148" width="2" height="2" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="1.76s" begin="2.22s" repeatCount="indefinite"/></rect>
+<rect x="620" y="152" width="2" height="2" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="1.95s" begin="2.82s" repeatCount="indefinite"/></rect>
+<rect x="973" y="242" width="2" height="2" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="3.73s" begin="3.38s" repeatCount="indefinite"/></rect>
+<rect x="534" y="604" width="2" height="2" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="4.12s" begin="0.44s" repeatCount="indefinite"/></rect>
+<rect x="902" y="598" width="2" height="2" fill="#B0A9E5"><animate attributeName="opacity" values="1;0.15;1" dur="2.77s" begin="3.94s" repeatCount="indefinite"/></rect>
+<rect x="588" y="18" width="2" height="2" fill="#FFFFFF"><animate attributeName="opacity" values="1;0.15;1" dur="1.6s" begin="0.45s" repeatCount="indefinite"/></rect>
+<rect x="227" y="454" width="2" height="2" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="2.49s" begin="1.14s" repeatCount="indefinite"/></rect>
+<rect x="529" y="56" width="3" height="3" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="3.04s" begin="2.84s" repeatCount="indefinite"/></rect>
+<g fill="#C8B3F6" opacity="0.8"><rect x="526" y="57" width="2" height="1"/><rect x="533" y="57" width="2" height="1"/><rect x="530" y="53" width="1" height="2"/><rect x="530" y="60" width="1" height="2"/><animate attributeName="opacity" values="0.9;0;0.9" dur="3.04s" begin="2.84s" repeatCount="indefinite"/></g>
+<rect x="755" y="67" width="2" height="2" fill="#B0A9E5"><animate attributeName="opacity" values="1;0.15;1" dur="1.88s" begin="3.04s" repeatCount="indefinite"/></rect>
+<rect x="522" y="381" width="2" height="2" fill="#FFFFFF"><animate attributeName="opacity" values="1;0.15;1" dur="2.0s" begin="1.16s" repeatCount="indefinite"/></rect>
+<rect x="709" y="265" width="3" height="3" fill="#B0A9E5"><animate attributeName="opacity" values="1;0.15;1" dur="2.36s" begin="0.66s" repeatCount="indefinite"/></rect>
+<g fill="#C8B3F6" opacity="0.8"><rect x="706" y="266" width="2" height="1"/><rect x="713" y="266" width="2" height="1"/><rect x="710" y="262" width="1" height="2"/><rect x="710" y="269" width="1" height="2"/><animate attributeName="opacity" values="0.9;0;0.9" dur="2.36s" begin="0.66s" repeatCount="indefinite"/></g>
+<rect x="151" y="12" width="3" height="3" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="2.2s" begin="1.56s" repeatCount="indefinite"/></rect>
+<rect x="989" y="363" width="2" height="2" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="3.23s" begin="0.55s" repeatCount="indefinite"/></rect>
+<rect x="88" y="569" width="2" height="2" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="1.79s" begin="1.81s" repeatCount="indefinite"/></rect>
+<rect x="720" y="575" width="2" height="2" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="3.31s" begin="3.21s" repeatCount="indefinite"/></rect>
+<rect x="679" y="280" width="2" height="2" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="2.61s" begin="3.69s" repeatCount="indefinite"/></rect>
+<rect x="283" y="541" width="2" height="2" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="2.07s" begin="3.16s" repeatCount="indefinite"/></rect>
+<rect x="879" y="13" width="2" height="2" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="2.92s" begin="2.24s" repeatCount="indefinite"/></rect>
+<rect x="397" y="85" width="2" height="2" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="3.32s" begin="1.05s" repeatCount="indefinite"/></rect>
+<rect x="68" y="29" width="2" height="2" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="3.18s" begin="2.09s" repeatCount="indefinite"/></rect>
+<rect x="550" y="67" width="2" height="2" fill="#FFFFFF"><animate attributeName="opacity" values="1;0.15;1" dur="1.79s" begin="0.9s" repeatCount="indefinite"/></rect>
+<rect x="140" y="105" width="2" height="2" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="2.92s" begin="1.96s" repeatCount="indefinite"/></rect>
+<rect x="652" y="54" width="2" height="2" fill="#C8B3F6"><animate attributeName="opacity" values="1;0.15;1" dur="2.68s" begin="3.51s" repeatCount="indefinite"/></rect></g>
+<line x1="70" y1="40" x2="70" y2="582" stroke="#2D1C7F" stroke-width="3" stroke-dasharray="6 6"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="2s" repeatCount="indefinite"/></line>
+<circle cx="70" cy="60" r="27" fill="#7546E8" stroke="#C8B3F6" stroke-width="2"/>
+<text x="70" y="64" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="11" font-weight="800" fill="#FFFFFF">2026 —</text>
+<rect x="120" y="30" width="850" height="106" rx="10" fill="#13152E" stroke="#2D1C7F" stroke-width="1.5"/>
+<text x="142" y="58" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="16" font-weight="800" fill="#C8B3F6">Independent Research &amp; Graduate Applications</text>
+<text x="142" y="78" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="12" fill="#7546E8" font-weight="700">Aug 2026 – Present</text>
+<text x="142" y="102" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="13.5" fill="#B0A9E5">Built HalluCheck and an on-device photo-editing AI pipeline;</text>
+<text x="142" y="122" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="13.5" fill="#B0A9E5">developing DocQA, a retrieval-augmented document QA app.</text>
+<circle cx="70" cy="184" r="27" fill="#7546E8" stroke="#C8B3F6" stroke-width="2"/>
+<text x="70" y="188" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="13" font-weight="800" fill="#FFFFFF">2025</text>
+<rect x="120" y="154" width="850" height="126" rx="10" fill="#13152E" stroke="#2D1C7F" stroke-width="1.5"/>
+<text x="142" y="182" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="16" font-weight="800" fill="#C8B3F6">Software Engineer Apprentice · Trellix, Bangalore</text>
+<text x="142" y="202" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="12" fill="#7546E8" font-weight="700">Jul 2025 – Jul 2026</text>
+<text x="142" y="226" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="13.5" fill="#B0A9E5">Threat intel &amp; malware analysis (Windows endpoint security).</text>
+<text x="142" y="246" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="13.5" fill="#B0A9E5">Parallelized a production workflow: 18 min → 3 min runtime.</text>
+<text x="142" y="266" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="13.5" fill="#B0A9E5">Self-healing disk monitor; contributed to RuleCraft AI agents.</text>
+<circle cx="70" cy="328" r="27" fill="#7546E8" stroke="#C8B3F6" stroke-width="2"/>
+<text x="70" y="332" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="13" font-weight="800" fill="#FFFFFF">2025</text>
+<rect x="120" y="298" width="850" height="86" rx="10" fill="#13152E" stroke="#2D1C7F" stroke-width="1.5"/>
+<text x="142" y="326" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="16" font-weight="800" fill="#C8B3F6">Intern · BEML Limited (Ministry of Defence)</text>
+<text x="142" y="346" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="12" fill="#7546E8" font-weight="700">Mar 2025</text>
+<text x="142" y="370" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="13.5" fill="#B0A9E5">SAP ERP, networking and ISO 27001 cybersecurity practices.</text>
+<circle cx="70" cy="432" r="27" fill="#7546E8" stroke="#C8B3F6" stroke-width="2"/>
+<text x="70" y="436" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="13" font-weight="800" fill="#FFFFFF">2023</text>
+<rect x="120" y="402" width="850" height="86" rx="10" fill="#13152E" stroke="#2D1C7F" stroke-width="1.5"/>
+<text x="142" y="430" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="16" font-weight="800" fill="#C8B3F6">Machine Learning Intern · CORIZO</text>
+<text x="142" y="450" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="12" fill="#7546E8" font-weight="700">Jul – Aug 2023</text>
+<text x="142" y="474" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="13.5" fill="#B0A9E5">Random Forest music-genre classifier on 1,000+ tracks: 90% acc.</text>
+<circle cx="70" cy="536" r="27" fill="#7546E8" stroke="#C8B3F6" stroke-width="2"/>
+<text x="70" y="540" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="13" font-weight="800" fill="#FFFFFF">2021</text>
+<rect x="120" y="506" width="850" height="86" rx="10" fill="#13152E" stroke="#2D1C7F" stroke-width="1.5"/>
+<text x="142" y="534" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="16" font-weight="800" fill="#C8B3F6">B.E. Artificial Intelligence &amp; ML · BMS College of Engg.</text>
+<text x="142" y="554" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="12" fill="#7546E8" font-weight="700">2021 – 2025</text>
+<text x="142" y="578" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="13.5" fill="#B0A9E5">CGPA 8.36/10, First Class with Distinction; final SGPA 9.44 / 9.50.</text>
+<rect x="1" y="1" width="998" height="620" rx="14" fill="none" stroke="#2D1C7F" stroke-width="2"/>
+</svg>
