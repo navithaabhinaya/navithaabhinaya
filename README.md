@@ -17,43 +17,35 @@
 
 <p align="center"><img src="./assets/div-stack.svg" width="100%" alt="Tech stack"/></p>
 
-<p align="center"><sub><b>LANGUAGES</b></sub><br/>
-<img src="https://img.shields.io/badge/Python-13152E?style=for-the-badge&logo=python&logoColor=C8B3F6&labelColor=13152E&color=13152E" alt="Python"/>
-<img src="https://img.shields.io/badge/SQL-13152E?style=for-the-badge&logo=mysql&logoColor=C8B3F6&labelColor=13152E&color=13152E" alt="SQL"/>
-<img src="https://img.shields.io/badge/Dart-13152E?style=for-the-badge&logo=dart&logoColor=C8B3F6&labelColor=13152E&color=13152E" alt="Dart"/>
-<img src="https://img.shields.io/badge/JavaScript-13152E?style=for-the-badge&logo=javascript&logoColor=C8B3F6&labelColor=13152E&color=13152E" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/C%2B%2B-13152E?style=for-the-badge&logo=cplusplus&logoColor=C8B3F6&labelColor=13152E&color=13152E" alt="C++"/>
+<h3 align="center">💻 Languages</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?theme=dark&perline=12&i=py,mysql,dart,js,cpp" alt="py, mysql, dart, js, cpp"/><br/>
 </p>
 
-<p align="center"><sub><b>ML & COMPUTER VISION</b></sub><br/>
-<img src="https://img.shields.io/badge/TensorFlow-13152E?style=for-the-badge&logo=tensorflow&logoColor=C8B3F6&labelColor=13152E&color=13152E" alt="TensorFlow"/>
-<img src="https://img.shields.io/badge/Keras-13152E?style=for-the-badge&logo=keras&logoColor=C8B3F6&labelColor=13152E&color=13152E" alt="Keras"/>
-<img src="https://img.shields.io/badge/PyTorch-13152E?style=for-the-badge&logo=pytorch&logoColor=C8B3F6&labelColor=13152E&color=13152E" alt="PyTorch"/>
-<img src="https://img.shields.io/badge/scikit--learn-13152E?style=for-the-badge&logo=scikitlearn&logoColor=C8B3F6&labelColor=13152E&color=13152E" alt="scikit-learn"/>
-<img src="https://img.shields.io/badge/OpenCV-13152E?style=for-the-badge&logo=opencv&logoColor=C8B3F6&labelColor=13152E&color=13152E" alt="OpenCV"/>
-<img src="https://img.shields.io/badge/MediaPipe-13152E?style=for-the-badge&logo=mediapipe&logoColor=C8B3F6&labelColor=13152E&color=13152E" alt="MediaPipe"/>
+<h3 align="center">🧠 Machine Learning & Computer Vision</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?theme=dark&perline=12&i=tensorflow,pytorch,sklearn,opencv" alt="tensorflow, pytorch, sklearn, opencv"/><br/>
+  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras"/>
+  <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=mediapipe&logoColor=white" alt="MediaPipe"/>
+  <img src="https://img.shields.io/badge/CNNs-7546E8?style=for-the-badge" alt="CNNs"/>
+  <img src="https://img.shields.io/badge/Transfer%20Learning-9B6BFF?style=for-the-badge" alt="Transfer Learning"/>
+  <img src="https://img.shields.io/badge/NLP-D58CF0?style=for-the-badge" alt="NLP"/>
 </p>
 
-<p align="center"><sub><b>LLMS & AGENTS</b></sub><br/>
-<img src="https://img.shields.io/badge/LangChain-13152E?style=for-the-badge&logo=langchain&logoColor=C8B3F6&labelColor=13152E&color=13152E" alt="LangChain"/>
-<img src="https://img.shields.io/badge/LangGraph-13152E?style=for-the-badge&logo=langgraph&logoColor=C8B3F6&labelColor=13152E&color=13152E" alt="LangGraph"/>
-<img src="https://img.shields.io/badge/RAG-13152E?style=for-the-badge&labelColor=13152E&color=13152E" alt="RAG"/>
-<img src="https://img.shields.io/badge/Multi--Agent%20Systems-13152E?style=for-the-badge&labelColor=13152E&color=13152E" alt="Multi-Agent Systems"/>
-<img src="https://img.shields.io/badge/Prompt%20Engineering-13152E?style=for-the-badge&labelColor=13152E&color=13152E" alt="Prompt Engineering"/>
+<h3 align="center">🤖 LLMs & Agents</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/LangGraph-2D1C7F?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph"/>
+  <img src="https://img.shields.io/badge/RAG-7546E8?style=for-the-badge" alt="RAG"/>
+  <img src="https://img.shields.io/badge/Multi--Agent%20Systems-9B6BFF?style=for-the-badge" alt="Multi-Agent Systems"/>
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-D58CF0?style=for-the-badge" alt="Prompt Engineering"/>
 </p>
 
-<p align="center"><sub><b>MLOPS, TOOLS & CLOUD</b></sub><br/>
-<img src="https://img.shields.io/badge/Linux-13152E?style=for-the-badge&logo=linux&logoColor=C8B3F6&labelColor=13152E&color=13152E" alt="Linux"/>
-<img src="https://img.shields.io/badge/Git-13152E?style=for-the-badge&logo=git&logoColor=C8B3F6&labelColor=13152E&color=13152E" alt="Git"/>
-<img src="https://img.shields.io/badge/GitHub%20Actions-13152E?style=for-the-badge&logo=githubactions&logoColor=C8B3F6&labelColor=13152E&color=13152E" alt="GitHub Actions"/>
-<img src="https://img.shields.io/badge/Docker-13152E?style=for-the-badge&logo=docker&logoColor=C8B3F6&labelColor=13152E&color=13152E" alt="Docker"/>
-<img src="https://img.shields.io/badge/Jenkins-13152E?style=for-the-badge&logo=jenkins&logoColor=C8B3F6&labelColor=13152E&color=13152E" alt="Jenkins"/>
-<img src="https://img.shields.io/badge/MLflow-13152E?style=for-the-badge&logo=mlflow&logoColor=C8B3F6&labelColor=13152E&color=13152E" alt="MLflow"/>
-<img src="https://img.shields.io/badge/Jupyter-13152E?style=for-the-badge&logo=jupyter&logoColor=C8B3F6&labelColor=13152E&color=13152E" alt="Jupyter"/>
-<img src="https://img.shields.io/badge/Flutter-13152E?style=for-the-badge&logo=flutter&logoColor=C8B3F6&labelColor=13152E&color=13152E" alt="Flutter"/>
-<img src="https://img.shields.io/badge/MongoDB-13152E?style=for-the-badge&logo=mongodb&logoColor=C8B3F6&labelColor=13152E&color=13152E" alt="MongoDB"/>
-<img src="https://img.shields.io/badge/AWS-13152E?style=for-the-badge&logo=amazonwebservices&logoColor=C8B3F6&labelColor=13152E&color=13152E" alt="AWS"/>
-<img src="https://img.shields.io/badge/Google%20Cloud-13152E?style=for-the-badge&logo=googlecloud&logoColor=C8B3F6&labelColor=13152E&color=13152E" alt="Google Cloud"/>
+<h3 align="center">⚙️ MLOps, Tools & Cloud</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?theme=dark&perline=12&i=linux,git,githubactions,docker,jenkins,mongodb,aws,gcp,flutter" alt="linux, git, githubactions, docker, jenkins, mongodb, aws, gcp, flutter"/><br/>
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
 </p>
 
 <p align="center"><img src="./assets/div-projects.svg" width="100%" alt="Featured projects"/></p>
